@@ -1,0 +1,389 @@
+[
+  {
+    "scheme_id": "PM-KISAN-001",
+    "scheme_name": "Pradhan Mantri Kisan Samman Nidhi",
+    "scheme_name_hi": "प्रधानमंत्री किसान सम्मान निधि",
+    "description": "Income support of Rs. 6000 per year to farmer families, payable in three equal installments of Rs. 2000 each. The amount is transferred directly to the bank accounts of eligible farmers.",
+    "description_hi": "किसान परिवारों को प्रति वर्ष 6000 रुपये की आय सहायता, प्रत्येक 2000 रुपये की तीन समान किस्तों में देय। राशि सीधे पात्र किसानों के बैंक खातों में स्थानांतरित की जाती है।",
+    "ministry": "Agriculture and Farmers Welfare",
+    "launch_date": "2019-02-24",
+    "status": "ACTIVE",
+    "eligibility_rules": [
+      {
+        "rule_id": "R001",
+        "criteria_name": "Land Ownership",
+        "field": "land_ownership_hectares",
+        "operator": "lte",
+        "value": 2.0,
+        "weight": 0.3,
+        "mandatory": true,
+        "description": "Must own cultivable land up to 2 hectares"
+      },
+      {
+        "rule_id": "R002",
+        "criteria_name": "Occupation",
+        "field": "occupation",
+        "operator": "in",
+        "value": ["farmer", "agricultural_laborer"],
+        "weight": 0.4,
+        "mandatory": true,
+        "description": "Must be a farmer or agricultural laborer"
+      },
+      {
+        "rule_id": "R003",
+        "criteria_name": "Income Limit",
+        "field": "income_annual",
+        "operator": "lte",
+        "value": 150000,
+        "weight": 0.3,
+        "mandatory": false,
+        "description": "Annual income should be less than 1.5 lakhs"
+      }
+    ],
+    "benefits": [
+      {
+        "type": "financial",
+        "amount": 6000,
+        "unit": "per_year",
+        "frequency": "quarterly",
+        "description": "Rs. 2000 every 4 months directly to bank account"
+      }
+    ],
+    "application_process": {
+      "online_url": "https://pmkisan.gov.in",
+      "offline_offices": ["CSC", "Agriculture Office", "Revenue Office"],
+      "documents_required": [
+        "Aadhaar Card",
+        "Land Records (Khata/Khatauni)",
+        "Bank Passbook",
+        "Mobile Number linked to Aadhaar"
+      ],
+      "processing_time_days": 30
+    },
+    "tags": ["farmer", "income_support", "agriculture", "rural", "direct_benefit_transfer"],
+    "target_demographics": ["small_farmers", "marginal_farmers"],
+    "geographic_coverage": ["ALL_STATES"]
+  },
+  {
+    "scheme_id": "PM-AWAS-001",
+    "scheme_name": "Pradhan Mantri Awas Yojana - Gramin",
+    "scheme_name_hi": "प्रधानमंत्री आवास योजना - ग्रामीण",
+    "description": "Housing scheme to provide affordable housing to rural poor. Provides financial assistance for construction of pucca houses with basic amenities.",
+    "description_hi": "ग्रामीण गरीबों को सस्ती आवास प्रदान करने के लिए आवास योजना। बुनियादी सुविधाओं के साथ पक्के मकानों के निर्माण के लिए वित्तीय सहायता प्रदान करता है।",
+    "ministry": "Rural Development",
+    "launch_date": "2016-11-20",
+    "status": "ACTIVE",
+    "eligibility_rules": [
+      {
+        "rule_id": "R001",
+        "criteria_name": "Location",
+        "field": "location.type",
+        "operator": "eq",
+        "value": "rural",
+        "weight": 0.3,
+        "mandatory": true,
+        "description": "Must be a rural resident"
+      },
+      {
+        "rule_id": "R002",
+        "criteria_name": "Housing Status",
+        "field": "housing_status",
+        "operator": "in",
+        "value": ["homeless", "kutcha_house"],
+        "weight": 0.4,
+        "mandatory": true,
+        "description": "Must be homeless or living in kutcha house"
+      },
+      {
+        "rule_id": "R003",
+        "criteria_name": "Income Limit",
+        "field": "income_annual",
+        "operator": "lte",
+        "value": 300000,
+        "weight": 0.3,
+        "mandatory": false,
+        "description": "Annual income should be less than 3 lakhs"
+      }
+    ],
+    "benefits": [
+      {
+        "type": "financial",
+        "amount": 120000,
+        "unit": "one_time",
+        "description": "Financial assistance for house construction in plains"
+      },
+      {
+        "type": "financial",
+        "amount": 130000,
+        "unit": "one_time",
+        "description": "Financial assistance for house construction in hilly areas"
+      }
+    ],
+    "application_process": {
+      "online_url": "https://rhreporting.nic.in",
+      "offline_offices": ["Gram Panchayat", "Block Development Office", "CSC"],
+      "documents_required": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Land Documents",
+        "Passport Size Photo",
+        "Bank Account Details"
+      ],
+      "processing_time_days": 45
+    },
+    "tags": ["housing", "rural", "poor", "construction", "basic_amenities"],
+    "target_demographics": ["rural_poor", "homeless", "bpl_families"],
+    "geographic_coverage": ["ALL_STATES"]
+  },
+  {
+    "scheme_id": "PM-UJJWALA-001",
+    "scheme_name": "Pradhan Mantri Ujjwala Yojana",
+    "scheme_name_hi": "प्रधानमंत्री उज्ज्वला योजना",
+    "description": "Scheme to provide LPG connections to women from Below Poverty Line (BPL) households. Aims to replace unhealthy cooking fuels with clean LPG.",
+    "description_hi": "गरीबी रेखा से नीचे (BPL) परिवारों की महिलाओं को LPG कनेक्शन प्रदान करने की योजना। स्वच्छ LPG के साथ अस्वस्थ cooking ईंधन को बदने का लक्ष्य।",
+    "ministry": "Petroleum and Natural Gas",
+    "launch_date": "2016-05-01",
+    "status": "ACTIVE",
+    "eligibility_rules": [
+      {
+        "rule_id": "R001",
+        "criteria_name": "Gender",
+        "field": "gender",
+        "operator": "eq",
+        "value": "female",
+        "weight": 0.3,
+        "mandatory": true,
+        "description": "Must be a woman"
+      },
+      {
+        "rule_id": "R002",
+        "criteria_name": "BPL Status",
+        "field": "bpl_status",
+        "operator": "eq",
+        "value": true,
+        "weight": 0.4,
+        "mandatory": true,
+        "description": "Must be from BPL household"
+      },
+      {
+        "rule_id": "R003",
+        "criteria_name": "Age",
+        "field": "age",
+        "operator": "gte",
+        "value": 18,
+        "weight": 0.3,
+        "mandatory": true,
+        "description": "Must be 18 years or older"
+      }
+    ],
+    "benefits": [
+      {
+        "type": "service",
+        "description": "Free LPG connection with stove and first refill"
+      },
+      {
+        "type": "subsidy",
+        "amount": 200,
+        "unit": "per_cylinder",
+        "description": "Subsidy on subsequent LPG refills"
+      }
+    ],
+    "application_process": {
+      "online_url": "https://pmuy.gov.in",
+      "offline_offices": ["LPG Distributor", "CSC", "Common Service Center"],
+      "documents_required": [
+        "Aadhaar Card",
+        "BPL Certificate/Ration Card",
+        "Bank Account Details",
+        "Passport Size Photo"
+      ],
+      "processing_time_days": 14
+    },
+    "tags": ["lpg", "women", "bpl", "clean_cooking", "health"],
+    "target_demographics": ["bpl_women", "rural_women"],
+    "geographic_coverage": ["ALL_STATES"]
+  },
+  {
+    "scheme_id": "PM-JAY-001",
+    "scheme_name": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana",
+    "scheme_name_hi": "आयुष्मान भारत प्रधानमंत्री जन आरोग्य योजना",
+    "description": "Health insurance scheme providing coverage of up to Rs. 5 lakh per family per year for secondary and tertiary care hospitalization.",
+    "description_hi": "स्वास्थ्य बीमा योजना जो द्वितीयक और तृतीयक देखभाल अस्पताल में भर्ती के लिए प्रति परिवार प्रति वर्ष 5 लाख रुपये तक का कवर प्रदान करती है।",
+    "ministry": "Health and Family Welfare",
+    "launch_date": "2018-09-23",
+    "status": "ACTIVE",
+    "eligibility_rules": [
+      {
+        "rule_id": "R001",
+        "criteria_name": "SECC Database",
+        "field": "secc_listed",
+        "operator": "eq",
+        "value": true,
+        "weight": 0.5,
+        "mandatory": true,
+        "description": "Must be listed in SECC 2011 database"
+      },
+      {
+        "rule_id": "R002",
+        "criteria_name": "Income",
+        "field": "income_annual",
+        "operator": "lte",
+        "value": 500000,
+        "weight": 0.3,
+        "mandatory": false,
+        "description": "Annual income less than 5 lakhs"
+      }
+    ],
+    "benefits": [
+      {
+        "type": "insurance",
+        "amount": 500000,
+        "unit": "per_family_per_year",
+        "description": "Health insurance coverage for hospitalization expenses"
+      }
+    ],
+    "application_process": {
+      "online_url": "https://pmjay.gov.in",
+      "offline_offices": ["Ayushman Mitra", "Hospital", "CSC"],
+      "documents_required": [
+        "Aadhaar Card",
+        "Ration Card/BPL Card",
+        "Mobile Number"
+      ],
+      "processing_time_days": 7
+    },
+    "tags": ["health", "insurance", "hospitalization", "poor", "family"],
+    "target_demographics": ["poor_families", "vulnerable_sections"],
+    "geographic_coverage": ["ALL_STATES"]
+  },
+  {
+    "scheme_id": "PM-SVANIDHI-001",
+    "scheme_name": "PM Street Vendor's Atmanirbhar Nidhi",
+    "scheme_name_hi": "पीएम स्ट्रीट वेंडर आत्मनिर्भर निधि",
+    "description": "Micro-credit scheme providing working capital loan up to Rs. 10,000 to street vendors to resume their livelihoods affected by COVID-19.",
+    "description_hi": "स्ट्रीट विक्रेताओं को COVID-19 से प्रभावित अपनी आजीविका फिर से शुरू करने के लिए 10,000 रुपये तक का कार्यशील पूंजी ऋण प्रदान करने वाली सूक्ष्म-क्रेडिट योजना।",
+    "ministry": "Housing and Urban Affairs",
+    "launch_date": "2020-06-01",
+    "status": "ACTIVE",
+    "eligibility_rules": [
+      {
+        "rule_id": "R001",
+        "criteria_name": "Street Vendor Status",
+        "field": "occupation",
+        "operator": "eq",
+        "value": "street_vendor",
+        "weight": 0.4,
+        "mandatory": true,
+        "description": "Must be a street vendor"
+      },
+      {
+        "rule_id": "R002",
+        "criteria_name": "Location",
+        "field": "location.type",
+        "operator": "eq",
+        "value": "urban",
+        "weight": 0.3,
+        "mandatory": true,
+        "description": "Must be in urban area"
+      },
+      {
+        "rule_id": "R003",
+        "criteria_name": "ID Card",
+        "field": "street_vendor_id",
+        "operator": "eq",
+        "value": true,
+        "weight": 0.3,
+        "mandatory": false,
+        "description": "Should have Street Vendor ID Card"
+      }
+    ],
+    "benefits": [
+      {
+        "type": "loan",
+        "amount": 10000,
+        "unit": "one_time",
+        "description": "Working capital loan at subsidized interest rate"
+      }
+    ],
+    "application_process": {
+      "online_url": "https://pmsvanidhi.mohua.gov.in",
+      "offline_offices": ["Urban Local Body", "CSC", "Bank Branch"],
+      "documents_required": [
+        "Aadhaar Card",
+        "Street Vendor Certificate/ID",
+        "Bank Account Details",
+        "Mobile Number"
+      ],
+      "processing_time_days": 21
+    },
+    "tags": ["street_vendor", "loan", "urban", "livelihood", "covid_recovery"],
+    "target_demographics": ["street_vendors", "urban_poor"],
+    "geographic_coverage": ["ALL_STATES"]
+  },
+  {
+    "scheme_id": "PM-SCHOLARSHIP-SC-001",
+    "scheme_name": "Post-Matric Scholarship for SC Students",
+    "scheme_name_hi": "एससी छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति",
+    "description": "Scholarship scheme for SC students studying at post-matriculation level to enable them to complete their education.",
+    "description_hi": "एससी छात्रों के लिए छात्रवृत्ति योजना जो पोस्ट-मैट्रिक स्तर पर पढ़ रहे हैं ताकि वे अपनी शिक्षा पूरी कर सकें।",
+    "ministry": "Social Justice and Empowerment",
+    "launch_date": "2014-01-01",
+    "status": "ACTIVE",
+    "eligibility_rules": [
+      {
+        "rule_id": "R001",
+        "criteria_name": "Category",
+        "field": "caste_category",
+        "operator": "eq",
+        "value": "SC",
+        "weight": 0.4,
+        "mandatory": true,
+        "description": "Must belong to Scheduled Caste"
+      },
+      {
+        "rule_id": "R002",
+        "criteria_name": "Education Level",
+        "field": "education_level",
+        "operator": "in",
+        "value": ["class_11", "class_12", "undergraduate", "postgraduate"],
+        "weight": 0.3,
+        "mandatory": true,
+        "description": "Must be in post-matric education"
+      },
+      {
+        "rule_id": "R003",
+        "criteria_name": "Family Income",
+        "field": "income_annual",
+        "operator": "lte",
+        "value": 250000,
+        "weight": 0.3,
+        "mandatory": true,
+        "description": "Family income should be less than 2.5 lakhs"
+      }
+    ],
+    "benefits": [
+      {
+        "type": "financial",
+        "amount": 0,
+        "unit": "variable",
+        "description": "Maintenance allowance, tuition fee, and other allowances as per rates"
+      }
+    ],
+    "application_process": {
+      "online_url": "https://scholarships.gov.in",
+      "offline_offices": ["College/Institution", "District Social Welfare Office"],
+      "documents_required": [
+        "Caste Certificate",
+        "Income Certificate",
+        "Marksheet",
+        "Bank Account Details",
+        "Aadhaar Card",
+        "Institute Verification"
+      ],
+      "processing_time_days": 60
+    },
+    "tags": ["scholarship", "sc", "education", "students", "post_matric"],
+    "target_demographics": ["sc_students", "poor_students"],
+    "geographic_coverage": ["ALL_STATES"]
+  }
+]

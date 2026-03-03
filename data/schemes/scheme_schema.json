@@ -1,0 +1,112 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Government Scheme Schema",
+  "type": "object",
+  "required": ["scheme_id", "scheme_name", "description", "ministry", "eligibility_rules", "benefits"],
+  "properties": {
+    "scheme_id": {
+      "type": "string",
+      "description": "Unique identifier for the scheme"
+    },
+    "scheme_name": {
+      "type": "string",
+      "description": "Name of the scheme in English"
+    },
+    "scheme_name_hi": {
+      "type": "string",
+      "description": "Name of the scheme in Hindi"
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed description in English"
+    },
+    "description_hi": {
+      "type": "string",
+      "description": "Detailed description in Hindi"
+    },
+    "ministry": {
+      "type": "string",
+      "description": "Ministry responsible for the scheme"
+    },
+    "launch_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Launch date of the scheme"
+    },
+    "expiry_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Expiry date if applicable"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["ACTIVE", "INACTIVE", "DRAFT"],
+      "description": "Current status of the scheme"
+    },
+    "eligibility_rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["rule_id", "criteria_name", "field", "operator", "value"],
+        "properties": {
+          "rule_id": { "type": "string" },
+          "criteria_name": { "type": "string" },
+          "criteria_name_hi": { "type": "string" },
+          "field": { "type": "string" },
+          "operator": {
+            "type": "string",
+            "enum": ["eq", "neq", "gt", "gte", "lt", "lte", "in", "not_in", "between", "regex"]
+          },
+          "value": {},
+          "weight": { "type": "number", "minimum": 0, "maximum": 1 },
+          "mandatory": { "type": "boolean" },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "benefits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type"],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": ["financial", "service", "subsidy", "insurance", "loan"]
+          },
+          "amount": { "type": "number" },
+          "unit": { "type": "string" },
+          "frequency": { "type": "string" },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "application_process": {
+      "type": "object",
+      "properties": {
+        "online_url": { "type": "string", "format": "uri" },
+        "offline_offices": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "documents_required": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "processing_time_days": { "type": "integer" }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "target_demographics": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "geographic_coverage": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

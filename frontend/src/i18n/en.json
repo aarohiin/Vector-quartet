@@ -1,0 +1,62 @@
+{
+  "app": {
+    "name": "Bharat Sewa Assistant",
+    "tagline": "Your AI-powered guide to government services"
+  },
+  "welcome": {
+    "title": "Welcome to Bharat Sewa",
+    "subtitle": "Discover government schemes you're eligible for",
+    "startButton": "Get Started",
+    "languageButton": "Change Language"
+  },
+  "voice": {
+    "tapToSpeak": "Tap to speak",
+    "listening": "Listening...",
+    "processing": "Processing...",
+    "tapToStop": "Tap to stop"
+  },
+  "profile": {
+    "title": "Your Profile",
+    "age": "Age",
+    "gender": "Gender",
+    "occupation": "Occupation",
+    "income": "Annual Income",
+    "location": "Location",
+    "state": "State",
+    "district": "District",
+    "category": "Category",
+    "saveButton": "Save Profile",
+    "editButton": "Edit Profile"
+  },
+  "schemes": {
+    "title": "Recommended Schemes",
+    "eligible": "You are eligible",
+    "notEligible": "You may not be eligible",
+    "checkEligibility": "Check Eligibility",
+    "benefits": "Benefits",
+    "documents": "Required Documents",
+    "apply": "How to Apply",
+    "viewDetails": "View Details"
+  },
+  "chat": {
+    "placeholder": "Type your message...",
+    "sendButton": "Send",
+    "greeting": "Hello! I'm your Bharat Sewa Assistant. How can I help you today?"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "network": "Network error. Please check your connection.",
+    "microphone": "Cannot access microphone. Please check permissions.",
+    "notFound": "Not found"
+  },
+  "common": {
+    "loading": "Loading...",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "close": "Close"
+  }
+}
